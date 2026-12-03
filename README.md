@@ -1,0 +1,1 @@
+# Quinal_EventRegistrationFormatter
