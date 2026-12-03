@@ -1,11 +1,13 @@
+from datetime import datetime
+
 # Get inputs and strip extra spaces
 first_name = input("Enter student first name: ").strip()
 last_name = input("Enter student last name: ").strip()
 section = input("Enter section: ").strip()
 event_name = input("Enter event name: ").strip()
-event_year = input("Enter event year: ").strip()
-event_month = input("Enter event month: ").strip()
-event_day = input("Enter event day: ").strip()
+event_year = int(input("Enter event year: "))
+event_month = int(input("Enter event month: "))
+event_day = int(input("Enter event day: "))
 
 # Format strings
 full_name = f"{first_name} {last_name}".title()
@@ -13,13 +15,18 @@ name_code = full_name.upper()
 formatted_section = section.upper()
 formatted_event = event_name.title()
 
+# Format date
+event_date = datetime(event_year, event_month, event_day)
+formatted_date = f"{event_date.strftime('%B')} {event_date.day}, {event_date.year}"
+
+# Display final summary
 print("\nStudent Event Registration Summary")
 print(f"Name: {full_name}")
 print(f"Name Code: {name_code}")
 print(f"Section: {formatted_section}")
 print(f"Event: {formatted_event}")
-print(f"Event Date: {event_month}/{event_day}/{event_year}")
+print(f"Event Date: {formatted_date}")
 print("Language Used: Python")
 print("String Feature Used: strip(), title(), upper()")
-print("Date/Time Feature Used: None")
+print("Date/Time Feature Used: datetime")
 print("\nRegistration record created successfully.")
