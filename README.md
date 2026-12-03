@@ -23,4 +23,8 @@ String Feature Used: strip(), title(), upper()
 Date/Time Feature Used: datetime
 Registration record created successfully.
 ## Reflection
-In the initial version, the program only accepted raw user inputs and printed them back without any formatting or validation. By adding string manipulation methods like .strip(), .title(), and .upper(), the second version cleaned up extra spaces and standardized the capitalization of names, sections, and event titles. In the final version, integrating Python's datetime module transformed basic numeric date inputs into a clean, readable format like "June 3, 2026." Overall, these incremental updates made the output much more professional, consistent, and user-friendly.
+• In my first version, my program could only accept raw user inputs and display them back without any formatting.
+• I improved my program by adding string manipulation methods to standardize text and Python's datetime module to format the event date.
+• The string method/function I used was .strip(), .title(), and .upper() because they remove accidental extra spaces and ensure consistent capitalization for names, sections, and event titles.
+• The date/time feature I used was the datetime module with .strftime() because it converts separate numeric inputs into a structured date object and displays the full month name in a clean, readable format.
+• The biggest change in my program was transforming plain, unformatted user text and numbers into a clean, organized, and professional registration summary.
